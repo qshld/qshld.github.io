@@ -1,0 +1,6 @@
+[[CURRENCIES]]
+code = "QSH"
+issuer = "r3qGzazvbMJbDs6ENprPCW7apweT8AiBCS"
+display_name = "Quantum Shield"
+desc = "Quantum Shield ($QSH) is a next-generation security and decentralized infrastructure token built on the XRP Ledger."
+icon = "https://elisabethstretching-blip.github.io/logo.jpeg"
